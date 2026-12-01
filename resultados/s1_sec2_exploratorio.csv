@@ -1,0 +1,69 @@
+seccion,medida,valor
+2,age | n,4238.0
+2,age | media,49.58
+2,age | mediana,49.0
+2,age | desv_estándar,8.57
+2,age | asimetría,0.23
+2,age | RIC,14.0
+2,cigsPerDay | n,4209.0
+2,cigsPerDay | media,9.0
+2,cigsPerDay | mediana,0.0
+2,cigsPerDay | desv_estándar,11.92
+2,cigsPerDay | asimetría,1.25
+2,cigsPerDay | RIC,20.0
+2,totChol | n,4188.0
+2,totChol | media,236.72
+2,totChol | mediana,234.0
+2,totChol | desv_estándar,44.59
+2,totChol | asimetría,0.87
+2,totChol | RIC,57.0
+2,sysBP | n,4238.0
+2,sysBP | media,132.35
+2,sysBP | mediana,128.0
+2,sysBP | desv_estándar,22.04
+2,sysBP | asimetría,1.15
+2,sysBP | RIC,27.0
+2,diaBP | n,4238.0
+2,diaBP | media,82.89
+2,diaBP | mediana,82.0
+2,diaBP | desv_estándar,11.91
+2,diaBP | asimetría,0.71
+2,diaBP | RIC,14.88
+2,BMI | n,4219.0
+2,BMI | media,25.8
+2,BMI | mediana,25.4
+2,BMI | desv_estándar,4.08
+2,BMI | asimetría,0.98
+2,BMI | RIC,4.97
+2,heartRate | n,4237.0
+2,heartRate | media,75.88
+2,heartRate | mediana,75.0
+2,heartRate | desv_estándar,12.03
+2,heartRate | asimetría,0.64
+2,heartRate | RIC,15.0
+2,glucose | n,3850.0
+2,glucose | media,81.97
+2,glucose | mediana,78.0
+2,glucose | desv_estándar,23.96
+2,glucose | asimetría,6.21
+2,glucose | RIC,16.0
+2,TenYearCHD | Sin evento | n,3594.0
+2,TenYearCHD | Sin evento | porcentaje,84.8
+2,TenYearCHD | Con evento | n,644.0
+2,TenYearCHD | Con evento | porcentaje,15.2
+2,age | Sin evento | n,3594.0
+2,age | Sin evento | mediana,48.0
+2,sysBP | Sin evento | n,3594.0
+2,sysBP | Sin evento | mediana,127.0
+2,glucose | Sin evento | n,3256.0
+2,glucose | Sin evento | mediana,78.0
+2,age | Con evento | n,644.0
+2,age | Con evento | mediana,55.0
+2,sysBP | Con evento | n,644.0
+2,sysBP | Con evento | mediana,139.0
+2,glucose | Con evento | n,594.0
+2,glucose | Con evento | mediana,79.0
+2,Spearman | sysBP y diaBP,0.78
+2,Spearman | age y sysBP,0.39
+2,glucose | faltantes | n,388.0
+2,glucose | faltantes | porcentaje,9.16
