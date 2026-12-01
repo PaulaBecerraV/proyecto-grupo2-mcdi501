@@ -1,0 +1,15 @@
+seccion,medida,valor
+1,n_filas,4238.0
+1,n_columnas,16.0
+1,duplicados,0.0
+1,faltantes_glucose_pct,9.16
+1,faltantes_education_pct,2.48
+1,faltantes_BPMeds_pct,1.25
+1,faltantes_totChol_pct,1.18
+1,faltantes_cigsPerDay_pct,0.68
+1,faltantes_BMI_pct,0.45
+1,faltantes_heartRate_pct,0.02
+1,n_casos_completos,3656.0
+1,pct_casos_completos,86.3
+1,outliers_sysBP,1.0
+1,outliers_totChol,2.0
