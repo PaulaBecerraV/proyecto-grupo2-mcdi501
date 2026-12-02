@@ -1,0 +1,24 @@
+seccion,medida,valor,ic95_inf,ic95_sup,n,metodo
+3,sysBP | media,132.35,131.69,133.02,4238,t de Student
+3,sysBP | mediana,128.0,,,4238,
+3,sysBP | desv_est,22.04,,,4238,
+3,sysBP | error_est,0.34,,,4238,
+3,sysBP | margen,0.66,,,4238,
+3,sysBP | faltantes,0.0,,,4238,
+3,sysBP | faltantes_%,0.0,,,4238,
+3,totChol | media,236.72,235.37,238.07,4188,t de Student
+3,totChol | mediana,234.0,,,4188,
+3,totChol | desv_est,44.59,,,4188,
+3,totChol | error_est,0.69,,,4188,
+3,totChol | margen,1.35,,,4188,
+3,totChol | faltantes,50.0,,,4188,
+3,totChol | faltantes_%,1.18,,,4188,
+3,glucose | media,81.97,81.21,82.72,3850,t de Student
+3,glucose | mediana,78.0,,,3850,
+3,glucose | desv_est,23.96,,,3850,
+3,glucose | error_est,0.39,,,3850,
+3,glucose | margen,0.76,,,3850,
+3,glucose | faltantes,388.0,,,3850,
+3,glucose | faltantes_%,9.16,,,3850,
+3,TenYearCHD | proporción (%),15.2,14.12,16.28,4238,Wald (aproximación normal)
+3,TenYearCHD | proporción (%) Wilson,15.2,14.15,16.31,4238,Wilson (complemento)
