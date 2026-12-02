@@ -1,0 +1,18 @@
+seccion,medida,valor
+4,A | media sysBP con evento,143.6
+4,A | media sysBP sin evento,130.3
+4,A | diferencia de medias,13.3
+4,A | IC95 diferencia inferior,11.1
+4,A | IC95 diferencia superior,15.5
+4,A | t de Welch,12.02
+4,A | gl Welch,784.0
+4,A | p Welch,1.21e-30
+4,A | p Mann-Whitney,9.82e-37
+4,A | d de Cohen,0.56
+4,A | Levene p,8.69e-16
+4,C | % con evento hombres,18.9
+4,C | % con evento mujeres,12.4
+4,C | riesgo relativo H/M,1.52
+4,C | chi-cuadrado,32.64
+4,C | p chi-cuadrado,1.11e-08
+4,C | V de Cramér,0.09
