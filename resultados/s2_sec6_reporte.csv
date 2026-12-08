@@ -1,0 +1,32 @@
+seccion,medida,valor
+6,d de Cohen S1 (promedio simple),0.56
+6,d de Cohen corregida (DE ponderada),0.62
+6,VIF máximo (todas),3.77
+6,VIF sysBP con diaBP,3.77
+6,VIF diaBP,3.0
+6,VIF sysBP sin diaBP,2.24
+6,VIF cigsPerDay,2.73
+6,VIF currentSmoker,2.58
+6,registros completos para VIF,3656
+6,eventos TenYearCHD (n),644
+6,eventos TenYearCHD (%),15.2
+6,razón sin evento / con evento,5.6
+6,glucosa faltante (n),388
+6,glucosa faltante (%),9.2
+6,faltantes glucosa | TenYearCHD | con / sin glucosa | p,15.4 / 12.9 | p = 0.209
+6,faltantes glucosa | male | con / sin glucosa | p,44.3 / 29.6 | p = 3.98e-08
+6,faltantes glucosa | diabetes | con / sin glucosa | p,2.7 / 1.0 | p = 0.0652
+6,faltantes glucosa | prevalentHyp | con / sin glucosa | p,31.3 / 28.9 | p = 0.358
+6,faltantes glucosa | currentSmoker | con / sin glucosa | p,49.1 / 52.8 | p = 0.173
+6,faltantes glucosa | BPMeds | con / sin glucosa | p,3.0 / 2.6 | p = 0.768
+6,faltantes glucosa | age | con / sin glucosa | p,49.6 / 49.0 | p = 0.185
+6,faltantes glucosa | sysBP | con / sin glucosa | p,132.4 / 131.4 | p = 0.463
+6,faltantes glucosa | BMI | con / sin glucosa | p,25.8 / 25.7 | p = 0.476
+6,faltantes glucosa | totChol | con / sin glucosa | p,237.0 / 233.6 | p = 0.201
+6,Spearman glucosa–diabetes,0.225
+6,Spearman glucosa–sysBP,0.117
+6,Spearman glucosa–age,0.116
+6,Spearman glucosa–heartRate,0.097
+6,Spearman glucosa–BMI,0.071
+6,Spearman glucosa–totChol,0.03
+6,Spearman glucosa–male,-0.009
