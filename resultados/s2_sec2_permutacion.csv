@@ -1,0 +1,12 @@
+seccion,medida,valor
+2,A | diferencia observada (mmHg),13.29
+2,A | permutaciones tan extremas,0.0
+2,A | p permutación,0.0001
+2,A | p Welch S1,1.21e-30
+2,A | DE nula (mmHg),0.94
+2,C | diferencia observada (pp),6.41
+2,C | permutaciones tan extremas,0.0
+2,C | p permutación,0.0001
+2,C | p chi-cuadrado S1,1.11e-08
+2,C | DE nula (pp),1.11
+2,permutaciones (B),10000.0
