@@ -1,0 +1,8 @@
+seccion,medida,valor,ic_clasico_inf,ic_clasico_sup,ic_percentil_inf,ic_percentil_sup,ic_bca_inf,ic_bca_sup,ee_bootstrap,sesgo_bootstrap,asimetria_bootstrap,remuestras
+1,Media de presión sistólica (mmHg),132.352,131.69,133.02,131.68,133.03,131.69,133.03,0.339,0.001,0.011,10000
+1,Media de colesterol total (mg/dL),236.722,235.37,238.07,235.34,238.13,235.34,238.13,0.704,0.001,-0.014,10000
+1,Media de glucosa (mg/dL),81.967,81.21,82.72,81.24,82.74,81.27,82.79,0.389,-0.002,0.098,10000
+1,Mediana de glucosa (mg/dL),78.0,77.0,78.0,77.0,78.0,,,0.173,-0.027,-4.698,10000
+1,Enfermedad coronaria a 10 años (%),15.196,14.12,16.28,14.11,16.3,14.16,16.33,0.554,-0.004,0.063,10000
+1,Diferencia de presión sistólica (mmHg),13.285,11.1,15.5,11.15,15.49,11.21,15.55,1.107,-0.009,0.049,10000
+1,d de Cohen (DE ponderada),0.617,0.53,0.7,0.52,0.72,0.52,0.72,0.051,-0.0,0.042,10000
