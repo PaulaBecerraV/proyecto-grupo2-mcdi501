@@ -1,0 +1,21 @@
+variable,escenario,n,media,ic95_inf,ic95_sup,cambio_media,cambio_pct,seccion,medida,valor,n_con_evento,n_sin_evento,diferencia_mmHg,p_welch,d_segun_s1,n_omisiones,diferencia_original,ee_jackknife,max_cambio_individual,estimador,valor_con_evento,valor_sin_evento,indice_original,age,sysBP,TenYearCHD,marcado_en_S1,diferencia_al_omitir,cambio_mmHg,cambio_absoluto
+sysBP,Original,4238.0,132.35240679565834,131.6887160253133,133.01609756600337,0.0,0.0,5,Media | sysBP | Original,132.35240679565834,,,,,,,,,,,,,,,,,,,,
+sysBP,Sin los tres extremos,4235.0,132.3017709563164,131.64211289342822,132.9614290192046,-0.05063583934193616,-0.038258344194763226,5,Media | sysBP | Sin los tres extremos,132.3017709563164,,,,,,,,,,,,,,,,,,,,
+totChol,Original,4188.0,236.72158548233045,235.37072329581974,238.07244766884116,0.0,0.0,5,Media | totChol | Original,236.72158548233045,,,,,,,,,,,,,,,,,,,,
+totChol,Sin los tres extremos,4185.0,236.521146953405,235.19748571710667,237.84480818970334,-0.20043852892544578,-0.084672687755552,5,Media | totChol | Sin los tres extremos,236.521146953405,,,,,,,,,,,,,,,,,,,,
+glucose,Original,3850.0,81.96675324675324,81.20967442585265,82.72383206765383,0.0,0.0,5,Media | glucose | Original,81.96675324675324,,,,,,,,,,,,,,,,,,,,
+glucose,Sin los tres extremos,3847.0,81.9542500649857,81.19718360036217,82.71131652960923,-0.01250318176754206,-0.015253967337101179,5,Media | glucose | Sin los tres extremos,81.9542500649857,,,,,,,,,,,,,,,,,,,,
+,Original,,,11.114680829976429,15.45567366008121,,,5,Contraste Welch | Original,13.28517724502882,644.0,3594.0,13.28517724502882,1.2096163396951798e-30,0.5587169124192619,,,,,,,,,,,,,,,
+,Sin los tres extremos,,,10.905969788455339,15.158161487918873,,,5,Contraste Welch | Sin los tres extremos,13.032065638187106,642.0,3593.0,13.032065638187106,9.851544143318988e-31,0.5565203577914959,,,,,,,,,,,,,,,
+,,,,11.116734986411155,15.453619503646484,,,5,Jackknife,13.28517724502882,,,,,,4238.0,13.28517724502882,1.1063684209108233,0.23542956637655266,,,,,,,,,,,
+,Original,,,,,,,5,Alternativa | Original | Media,13.28517724502882,,,13.28517724502882,,,,,,,Media,143.6187888198758,130.33361157484697,,,,,,,,
+,Original,,,,,,,5,Alternativa | Original | Mediana,12.0,,,12.0,,,,,,,Mediana,139.0,127.0,,,,,,,,
+,Original,,,,,,,5,Alternativa | Original | Media recortada: 10 % por cola,12.990014932453533,,,12.990014932453533,,,,,,,Media recortada: 10 % por cola,141.31007751937983,128.3200625869263,,,,,,,,
+,Sin los tres extremos,,,,,,,5,Alternativa | Sin los tres extremos | Media,13.032065638187106,,,13.032065638187106,,,,,,,Media,143.3582554517134,130.3261898135263,,,,,,,,
+,Sin los tres extremos,,,,,,,5,Alternativa | Sin los tres extremos | Mediana,12.0,,,12.0,,,,,,,Mediana,139.0,127.0,,,,,,,,
+,Sin los tres extremos,,,,,,,5,Alternativa | Sin los tres extremos | Media recortada: 10 % por cola,12.889329385890733,,,12.889329385890733,,,,,,,Media recortada: 10 % por cola,141.19941634241246,128.31008695652173,,,,,,,,
+,,,,,,,,5,Influencia individual | 481,-0.23542956637655266,,,,,,,,,,,,,481.0,64.0,295.0,1.0,True,13.049747678652267,-0.23542956637655266,0.23542956637655266
+,,,,,,,,5,Influencia individual | 3489,-0.16233469856942406,,,,,,,,,,,,,3489.0,62.0,248.0,1.0,False,13.122842546459395,-0.16233469856942406,0.16233469856942406
+,,,,,,,,5,Influencia individual | 864,-0.15611385875604356,,,,,,,,,,,,,864.0,59.0,244.0,1.0,False,13.129063386272776,-0.15611385875604356,0.15611385875604356
+,,,,,,,,5,Influencia individual | 2091,-0.1421169691759303,,,,,,,,,,,,,2091.0,65.0,235.0,1.0,False,13.14306027585289,-0.1421169691759303,0.1421169691759303
+,,,,,,,,5,Influencia individual | 1588,-0.11412319001576066,,,,,,,,,,,,,1588.0,55.0,217.0,1.0,False,13.171054055013059,-0.11412319001576066,0.11412319001576066
