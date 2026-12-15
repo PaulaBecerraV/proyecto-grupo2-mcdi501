@@ -1,0 +1,26 @@
+{
+  "modelos": {
+    "M1": [
+      "age",
+      "sysBP",
+      "male"
+    ],
+    "M2": [
+      "age",
+      "sysBP",
+      "male",
+      "cigsPerDay",
+      "glucose",
+      "prevalentHyp",
+      "totChol",
+      "prevalentStroke"
+    ],
+    "M3": [
+      "age",
+      "sysBP",
+      "male",
+      "cigsPerDay",
+      "glucose"
+    ]
+  }
+}
