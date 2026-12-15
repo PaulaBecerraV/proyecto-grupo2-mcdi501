@@ -1,0 +1,8 @@
+Variable,Método,Entrenamiento,Prueba,R² entrenamiento,Total
+glucose,Regresión,267,121,0.39037458679002324,388
+BMI,Regresión,13,6,0.11862553615227522,19
+totChol,Regresión,39,11,0.08450867751346258,50
+cigsPerDay,Regresión,24,5,0.617239387839472,29
+heartRate,Regresión,1,0,0.016201811755602646,1
+education,Moda,67,38,,105
+BPMeds,Moda,38,15,,53

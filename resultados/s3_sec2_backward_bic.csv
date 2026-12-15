@@ -1,0 +1,5 @@
+Iteracion,Accion,Variable,BIC,Reduccion_BIC,AIC,N_predictores,Variables
+0,Inicial,-,3619.2185342101825,0.0,3565.2607746275653,8,"age, sysBP, male, cigsPerDay, glucose, prevalentHyp, totChol, prevalentStroke"
+1,Eliminar,prevalentStroke,3613.935489375002,5.28304483518059,3565.9730364126754,7,"age, sysBP, male, cigsPerDay, glucose, prevalentHyp, totChol"
+2,Eliminar,totChol,3609.9304587070637,4.005030667938172,3567.963312365028,6,"age, sysBP, male, cigsPerDay, glucose, prevalentHyp"
+3,Eliminar,prevalentHyp,3607.367144071346,2.5633146357176884,3571.3953043496012,5,"age, sysBP, male, cigsPerDay, glucose"

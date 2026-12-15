@@ -116,6 +116,149 @@ def particion(df, prop_prueba=0.30, semilla=SEMILLA):
     es_prueba = df.index.isin(prueba)
     return df.loc[~es_prueba].copy(), df.loc[es_prueba].copy()
 
+def preparar_particion_regresion(df, prop_prueba=0.30, semilla=SEMILLA):
+    """
+    Realiza una partición estratificada e imputa los datos faltantes
+    utilizando exclusivamente información del entrenamiento.
+
+    Reproduce la estrategia de regresión definida en S3_01,
+    evitando que el conjunto de prueba participe en la estimación
+    de los parámetros de imputación.
+
+    Retorna:
+        entrenamiento: DataFrame de entrenamiento imputado.
+        prueba: DataFrame de prueba imputado.
+        resumen: DataFrame con cantidades imputadas y R².
+    """
+
+    entrenamiento, prueba = particion(
+        df,
+        prop_prueba=prop_prueba,
+        semilla=semilla
+    )
+
+    predictores_imputacion = {
+        "glucose": [
+            "male", "diabetes", "sysBP", "age", "heartRate"
+        ],
+        "BMI": [
+            "age", "male", "sysBP", "heartRate"
+        ],
+        "totChol": [
+            "age", "BMI", "sysBP", "male"
+        ],
+        "cigsPerDay": [
+            "currentSmoker", "age", "male"
+        ],
+        "heartRate": [
+            "age", "BMI", "male"
+        ]
+    }
+
+    resumen_imputacion = []
+
+    # Imputación de variables cuantitativas
+    for variable, predictores in predictores_imputacion.items():
+
+        completos = entrenamiento.dropna(
+            subset=predictores + [variable]
+        )
+
+        X = sm.add_constant(
+            completos[predictores],
+            has_constant="add"
+        )
+
+        y = completos[variable]
+
+        modelo = sm.OLS(y, X).fit()
+
+        cantidades = []
+
+        # Aplicar el mismo modelo a ambos conjuntos
+        for datos in [entrenamiento, prueba]:
+
+            faltantes = (
+                datos[variable].isna()
+                & datos[predictores].notna().all(axis=1)
+            )
+
+            cantidades.append(int(faltantes.sum()))
+
+            if faltantes.any():
+
+                X_pred = sm.add_constant(
+                    datos.loc[faltantes, predictores],
+                    has_constant="add"
+                )
+
+                datos.loc[faltantes, variable] = (
+                    modelo.predict(X_pred)
+                )
+
+        resumen_imputacion.append({
+            "Variable": variable,
+            "Método": "Regresión",
+            "Entrenamiento": cantidades[0],
+            "Prueba": cantidades[1],
+            "R² entrenamiento": modelo.rsquared
+        })
+
+    # Imputación de variables categóricas
+    for variable in ["education", "BPMeds"]:
+
+        moda = entrenamiento[variable].mode().iloc[0]
+
+        cantidades = []
+
+        for datos in [entrenamiento, prueba]:
+
+            cantidades.append(
+                int(datos[variable].isna().sum())
+            )
+
+            datos[variable] = datos[variable].fillna(moda)
+
+        resumen_imputacion.append({
+            "Variable": variable,
+            "Método": "Moda",
+            "Entrenamiento": cantidades[0],
+            "Prueba": cantidades[1],
+            "R² entrenamiento": np.nan
+        })
+
+    # Consolidación de resultados
+    resumen = pd.DataFrame(resumen_imputacion)
+
+    resumen["Total"] = (
+        resumen["Entrenamiento"] + resumen["Prueba"]
+    )
+
+    # Verificación de integridad
+    for nombre, datos in [
+        ("entrenamiento", entrenamiento),
+        ("prueba", prueba)
+    ]:
+
+        faltantes = int(datos.isna().sum().sum())
+
+        if faltantes > 0:
+            raise ValueError(
+                f"Persisten {faltantes} valores faltantes "
+                f"en {nombre}."
+            )
+
+    if entrenamiento.index.intersection(prueba.index).size > 0:
+        raise ValueError(
+            "Existen registros compartidos entre conjuntos."
+        )
+
+    if len(entrenamiento) + len(prueba) != len(df):
+        raise ValueError(
+            "La partición no conserva el tamaño muestral."
+        )
+
+    return entrenamiento, prueba, resumen
 
 def preparar(df_tr, df_te, variables):
     """Arma las matrices X de entrenamiento y prueba para las variables pedidas:
