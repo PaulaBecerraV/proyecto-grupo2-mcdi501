@@ -1,0 +1,7 @@
+seccion,variable,coeficiente,OR,or_wald_inf,or_wald_sup,or_percentil_inf,or_percentil_sup,or_bca_inf,or_bca_sup,ee_wald,ee_robusto,ee_bootstrap,razon_ee_boot_wald,sesgo,pct_mismo_signo,efecto_estable,wald_subestima,remuestras,modelo
+2.3,const,-0.421,0.656,0.586,0.735,0.565,0.746,0.575,0.756,0.058,0.087,0.07,1.21,-0.0066,100.0,True,True,10000,M3
+2.3,age,0.616,1.851,1.691,2.027,1.651,2.092,1.645,2.081,0.046,0.061,0.061,1.31,0.0022,100.0,True,True,10000,M3
+2.3,sysBP,0.42,1.522,1.398,1.657,1.369,1.704,1.363,1.696,0.043,0.056,0.056,1.28,0.0023,100.0,True,True,10000,M3
+2.3,male,0.353,1.423,1.203,1.683,1.13,1.8,1.121,1.793,0.086,0.12,0.121,1.41,0.0031,99.79,True,True,10000,M3
+2.3,cigsPerDay,0.234,1.264,1.162,1.374,1.127,1.413,1.128,1.414,0.043,0.058,0.058,1.35,0.0001,99.99,True,True,10000,M3
+2.3,glucose,0.168,1.183,1.096,1.276,1.077,1.305,1.079,1.308,0.039,0.046,0.048,1.25,0.0007,99.98,True,True,10000,M3
