@@ -1,0 +1,10 @@
+modelo,n_variables,version,conjunto,accuracy,precision,recall,especificidad,f1,auc,aic_sin_ponderar,bic_sin_ponderar,es_final
+M1,3,ponderado,entrenamiento,0.677,0.273,0.678,0.676,0.39,0.73,2267.9,2291.9,False
+M1,3,ponderado,prueba,0.67,0.252,0.596,0.683,0.354,0.688,2267.9,2291.9,False
+M1,3,sin ponderar,prueba,0.846,0.4,0.031,0.992,0.058,0.69,2267.9,2291.9,False
+M2,8,ponderado,entrenamiento,0.679,0.278,0.694,0.677,0.397,0.741,2239.7,2293.7,False
+M2,8,ponderado,prueba,0.678,0.267,0.642,0.685,0.377,0.706,2239.7,2293.7,False
+M2,8,sin ponderar,prueba,0.853,0.667,0.062,0.994,0.114,0.707,2239.7,2293.7,False
+M3,5,ponderado,entrenamiento,0.679,0.277,0.687,0.678,0.395,0.739,2241.5,2277.4,True
+M3,5,ponderado,prueba,0.675,0.26,0.617,0.686,0.366,0.703,2241.5,2277.4,True
+M3,5,sin ponderar,prueba,0.85,0.55,0.057,0.992,0.103,0.704,2241.5,2277.4,True

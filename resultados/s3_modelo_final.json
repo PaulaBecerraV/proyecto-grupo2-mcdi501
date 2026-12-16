@@ -1,0 +1,13 @@
+{
+  "modelo": "M3",
+  "variables": [
+    "age",
+    "sysBP",
+    "male",
+    "cigsPerDay",
+    "glucose"
+  ],
+  "umbral": 0.5,
+  "estrategia": "regresion",
+  "criterio": "mayor AUC en prueba; si la diferencia es menor a 0,01, menos variables; clases ponderadas y umbral 0,5"
+}
