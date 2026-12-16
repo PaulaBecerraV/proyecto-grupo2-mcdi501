@@ -1,0 +1,22 @@
+seccion,medida,valor
+2.4,VIF age,1.23
+2.4,VIF sysBP,1.2
+2.4,VIF male,1.11
+2.4,VIF cigsPerDay,1.15
+2.4,VIF glucose,1.02
+2.4,p Box-Tidwell age,0.0017
+2.4,p Box-Tidwell sysBP,0.4564
+2.4,p Box-Tidwell cigsPerDay,0.2287
+2.4,p Box-Tidwell glucose,0.1887
+2.4,Cook: corte 4/n,0.0013
+2.4,Cook: observaciones sobre 4/n,129
+2.4,Cook: % sobre 4/n,4.3
+2.4,Cook: % con evento entre las influyentes,76.0
+2.4,Cook: máxima,0.0229
+2.4,Cook: registro sysBP 295 mmHg,0.0001
+2.4,Cambio % OR age sin las 10 más influyentes,2.7
+2.4,Cambio % OR sysBP sin las 10 más influyentes,1.1
+2.4,Cambio % OR male sin las 10 más influyentes,-0.4
+2.4,Cambio % OR cigsPerDay sin las 10 más influyentes,1.4
+2.4,Cambio % OR glucose sin las 10 más influyentes,2.1
+2.4,Residuos agrupados fuera de ±2 EE,0 de 20
