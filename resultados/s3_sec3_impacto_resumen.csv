@@ -1,0 +1,4 @@
+estrategia,n_total,n_entrenamiento,n_prueba,umbral,auc_prueba,accuracy_prueba,recall_prueba,auc_prueba_comun,accuracy_prueba_comun
+Eliminación de casos,3656,2565,1091,0.5,0.705,0.682,0.587,0.705,0.682
+Imputación simple,4238,2967,1271,0.5,0.702,0.675,0.622,0.705,0.677
+Imputación por regresión,4238,2967,1271,0.5,0.703,0.675,0.617,0.705,0.68
